@@ -14,3 +14,4 @@ namespace X8X3UV_feleves_GUI
         }
     }
 }
+//április 12.
